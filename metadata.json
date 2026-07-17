@@ -1,0 +1,6 @@
+{
+  "name": "Barge Voice Agent",
+  "description": "An interruption-aware conversational voice agent utilizing plan-tree dialogue tracking, real-time spoken token logging, and Gemini-powered re-planning.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
